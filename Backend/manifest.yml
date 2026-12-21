@@ -1,0 +1,12 @@
+applications:
+  - name: SAP-INEBURA-pro
+    path: .
+    memory: 1GB
+    disk_quota: 1GB
+    instances: 1
+    command: npm start
+
+    buildpacks:
+      - nodejs_buildpack
+
+    
